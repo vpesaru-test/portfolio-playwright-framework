@@ -1,0 +1,24 @@
+{
+  "name": "portfolio-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright (JavaScript) UI automation framework for the Vidyullatha Pesaru portfolio site",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:nav": "playwright test tests/navbar.spec.js",
+    "test:contact": "playwright test tests/contact.spec.js",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:debug": "playwright test --project=chromium --debug",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
