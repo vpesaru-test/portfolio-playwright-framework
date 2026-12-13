@@ -13,14 +13,14 @@ It covers the **top navigation bar** and the **contact details**.
 ```bash
 cd portfolio-playwright-framework
 npm install              # installs @playwright/test
-npx playwright install   # downloads Chromium, Firefox and WebKit
+npx playwright install chromium   # only Chromium is enabled for now
 ```
 
 ## Run the tests
 
 | Command | What it does |
 |---|---|
-| `npm test` | All tests on Chromium, Firefox and WebKit |
+| `npm test` | All tests on Chromium (Firefox and WebKit are commented out in `playwright.config.js`) |
 | `npm run test:chromium` | All tests on Chromium only (fastest) |
 | `npm run test:headed` | Chromium with a visible browser |
 | `npm run test:nav` | Only the nav bar suite |
